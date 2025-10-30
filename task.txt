@@ -1,0 +1,28 @@
+Task
+Match and group websites by the similarity of their logos. 
+
+Context
+Logos are instrumental for a company’s identity – they’re the symbol that customers use to recognize your brand. Ideally, you’ll want people to instantly connect the sight of your logo with the memory of what your company does – and, more importantly, how it makes them feel.
+
+Guidelines
+Take the time to deeply understand the problem before writing code. Even the most sophisticated solution is ineffective if it solves the wrong problem. Misalignment in problem definition leads to incorrect conclusions and wasted effort.
+We know this is a clustering problem, you know this is a clustering problem, question is: can you do it without ML algorithms (like DBSCAN or k-means clustering)?
+Check whether the program correctly extracts the logo and matches them properly (as a human, you instantly recognize them, but this is way harder for a machine).
+Explore this from as many different angles as you can. It will generate valuable questions.
+From a tech stack perspective, you can use any programming language, toolset or libraries you’re comfortable with or find necessary, especially if you know it would be a better option or a more interesting one (we generally prefer Node, Python, Scala).
+At Veridion, we run similar algorithms on billions of records. While your solution doesn’t need to scale to that level, it would be impressive if it does. For now, however, what matters most is your approach to solving the problem—if your solution is exceptional for the given dataset, we trust that you can scale it effectively using the right tools.
+Resources
+If you’re ready to jump into the problem, please start with the following list of company websites:
+
+logos.snappy.parquet
+Expected Deliverables
+Solution explanation / presentation
+Provide an explanation or presentation of your solution and results. You have total creative freedom here—feel free to impress with your thinking process, the paths you took or decided not to take, the reasoning behind your decisions and what led to your approach.
+
+Output
+Out of the given dataset your algorithm should be able to extract logos for more than 97% of them.
+Your program should output multiple groups, each containing one or more websites (it could be possible that some logos would be unique to only one website). Make sure to upload your results along with the code.
+Code and Logic
+Include the code that enabled you to achieve this task for the provided list, and ideally, for any list of any size.
+Submit your project
+When you’re finished with the challenge, please submit the link to your Github project below.
